@@ -53,7 +53,7 @@ Write-Host "`n[3/7] Setting up MCP servers..." -ForegroundColor Yellow
 $openBrainDir = "$HOME_DIR\Projects\open-brain"
 if (-not (Test-Path "$openBrainDir\mcp-server\src\index.js")) {
     Write-Host "  Cloning open-brain..." -ForegroundColor Gray
-    git clone git@github.com:mrmoe28/solarserviceos.git "$openBrainDir" 2>$null
+    git clone git@github.com:mrmoe28/open-brain.git "$openBrainDir" 2>$null
     if ($LASTEXITCODE -ne 0) {
         Write-Host "  WARNING: Could not clone open-brain. Copy it manually to $openBrainDir" -ForegroundColor Red
     }
